@@ -1,0 +1,35 @@
+{
+  "name": "co",
+  "version": "1.0.0",
+  "description": "A CLI coding tool built with Bun, TypeScript, Ink, and React",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {
+    "ink": "^6.2.2",
+    "ink-spinner": "^5.0.0",
+    "ink-text-input": "^6.0.0",
+    "react": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/ink": "^2.0.3",
+    "@types/ink-spinner": "^3.0.5",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.1.12",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "cli",
+    "coding",
+    "tool",
+    "bun",
+    "typescript",
+    "ink"
+  ],
+  "author": "",
+  "license": "MIT"
+}
