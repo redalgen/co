@@ -6,12 +6,13 @@
   "type": "module",
   "scripts": {
     "start": "bun run index.tsx",
-    "dev": "bun --watch index.ts"
+    "dev": "bun --watch index.tsx"
   },
   "dependencies": {
     "ink": "^6.2.2",
     "ink-spinner": "^5.0.0",
     "ink-text-input": "^6.0.0",
+    "openai": "^5.19.1",
     "react": "^19.1.1"
   },
   "devDependencies": {

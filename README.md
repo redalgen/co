@@ -1,17 +1,6 @@
-# co - CLI Coding Assistant
+# co
 
-A modern CLI coding tool built with Bun, TypeScript, Ink, and React that helps you with coding questions and tasks directly from your terminal.
-
-![Demo](demo.gif) <!-- You can add a demo gif here -->
-
-## Features
-
-- 🎨 **Beautiful CLI Interface** - Modern, colorful terminal UI with intuitive design
-- 💡 **Smart Suggestions** - Get relevant coding suggestions based on your queries
-- 🕒 **Query History** - Access your previous questions with clickable history
-- 📚 **Rich Responses** - Well-formatted, structured answers to your coding questions
-- ⌨️ **Interactive Elements** - Click on suggestions and history items to reuse them
-- 🆘 **Built-in Help** - Type "help" for usage instructions and tips
+A CLI AI tool built with Bun, TypeScript, Ink, and React that helps you with questions directly from your terminal.
 
 ## Installation
 
@@ -26,14 +15,8 @@ bun install
 To run the application:
 
 ```bash
-bun run index.ts
+bun start
 ```
-
-### Commands
-
-- `help` - Show help information
-- `clear` - Clear the current result
-- `history` - Show your query history
 
 ### Tips
 
@@ -42,9 +25,26 @@ bun run index.ts
 - Use the suggestions panel for inspiration
 - Click on history items or suggestions to reuse them
 
-## Development
+## AI Setup (OpenAI)
 
-This project was created using `bun init` in bun v1.2.18. [Bun](https://bun.sh) is a fast all-in-one JavaScript runtime.
+This app can answer your coding questions using OpenAI's API.
+
+1. Copy env example and set your key
+
+```bash
+cp .env.example .env
+```
+
+2. Edit `.env` and set at least:
+
+```bash
+AI_API_KEY=sk-...
+# Optional overrides
+AI_MODEL=gpt-4o-mini
+# AI_BASE_URL=https://api.openai.com/v1
+```
+
+3. Run the app. If the key is missing you will see a warning in the output:
 
 ### Available Scripts
 
